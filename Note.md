@@ -52,7 +52,6 @@ C++ 中的每一个对象、引用、函数和表达式都会关联一个类型�
 
 ## Hello World
 `
-
 #include <iostream>
 
 int main() {
@@ -62,5 +61,4 @@ int main() {
     return 0;
 
 }
-
 `
