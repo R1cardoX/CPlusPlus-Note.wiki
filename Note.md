@@ -55,14 +55,11 @@ C++ 中的每一个对象、引用、函数和表达式都会关联一个类型�
 #include <iostream>
 
 int main() {
-
     std::cout << "Hello, world!" << std::endl;
-
     return 0;
-
 }
 ```
-当然你也可以这么写
+当然主函数也可以这么写，这样的话就可以传入命令行的参数了，argc是命令行参数的个数，argv是命令行参数组成的数组，注意argv[0]是程序本身参数是从下标1开始
 ```cpp
 int main(int argc, char *argv[]) {
     // ...
