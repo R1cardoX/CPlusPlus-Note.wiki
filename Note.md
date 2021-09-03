@@ -66,6 +66,7 @@ int main(int argc, char *argv[]) {
 }
 ```
 当然你也可以为这个hello world做进一步的简化但并不推荐这么做：
+使用`using namespace std;`避免在cout、endl前声明std，使用'\n'代替endl
 ```cpp
 #include <iostream>
 using namespace std;
@@ -74,4 +75,3 @@ int main() {
     return 0;
 }
 ```
-使用`using namespace std;`避免在cout、endl前声明std，使用'\n'代替endl
