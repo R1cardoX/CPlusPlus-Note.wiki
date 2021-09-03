@@ -33,7 +33,7 @@ C++标准程序库充分吸收了C标准程序库，并佐以少许的修改，�
 使用标准模板库（例如：使用std::vector或std::string来取代C风格的数组或字符数组）有助于导向更安全和更灵活的软件。
 
 在STL在纳入C++标准以前，是来自HP和后来的SGI的第三方程式库，标准中并未称之为“STL”，它只是标准库中的一部分，但仍有许多人使用这个名称，以别于其它的标准库（输入／输出流、国际化、诊断、C程序库子集，等等）。 另外，如std::basic_string此类标准委员会添加的接口，有时也被误认为STL；实际上它们并不存在于原始的SGI STL中，在标准化后SGI STL才从标准库吸收加入其中。
-# 基本概念
+# 基本概念 (引用自cppreference)
 
 一个 C++ 程序是一个含有声明的文本文件（通常为头文件与源文件）序列。它们被翻译成一个可执行程序，C++ 实现通过调用其主 (main) 函数执行这一程序。
 
@@ -65,3 +65,13 @@ int main(int argc, char *argv[]) {
     // ...
 }
 ```
+当然你也可以为这个hello world做进一步的简化但并不推荐这么做：
+```cpp
+#include <iostream>
+using namespace std;
+int main() {
+    cout << "Hello, world!\n";
+    return 0;
+}
+```
+使用`using namespace std;`避免在cout、endl前声明std，使用'\n'代替endl
