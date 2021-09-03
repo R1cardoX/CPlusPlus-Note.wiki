@@ -62,3 +62,9 @@ int main() {
 
 }
 ```
+当然你也可以这么写
+```cpp
+int main(int argc, char *argv[]) {
+    // ...
+}
+```
