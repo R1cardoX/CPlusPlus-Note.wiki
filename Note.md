@@ -52,13 +52,14 @@ C++ 中的每一个对象、引用、函数和表达式都会关联一个类型�
 
 ## Hello World
 ```cpp
-#include <iostream>
+#include <iostream> //引用名为iostream的c++标准库，并不是所有的程序都需要引用这个头文件这个头文件可以解释为io stream理解为输入输出流
 
-int main() {
-    std::cout << "Hello, world!" << std::endl;
-    return 0;
+int main() { //主函数 程序从这里开始
+    std::cout << "Hello, world!" << std::endl; //使用cout函数输出一个字符串，使用endl表示结尾需要换行。
+    return 0; //根据ISO C++的规定，全局main函数必须返回int。 
 }
 ```
+
 当然主函数也可以这么写，这样的话就可以传入命令行的参数了，argc是命令行参数的个数，argv是命令行参数组成的数组，注意argv[0]是程序本身参数是从下标1开始
 ```cpp
 int main(int argc, char *argv[]) {
