@@ -51,7 +51,7 @@ C++ 中的每一个对象、引用、函数和表达式都会关联一个类型�
 被声明的且不是非静态数据成员的对象和引用是变量。
 
 ## Hello World
-```
+```cpp
 #include <iostream>
 
 int main() {
